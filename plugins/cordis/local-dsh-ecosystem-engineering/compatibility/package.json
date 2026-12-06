@@ -1,0 +1,14 @@
+{
+  "name": "@dsh-ecosystem/compatibility",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:unit": "npm test",
+    "verify": "npm run test:unit && node --check index.js"
+  }
+}

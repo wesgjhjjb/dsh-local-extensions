@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-local-model-timeouts
+      name: '@local/dsh-local-model-timeouts'

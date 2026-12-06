@@ -1,0 +1,63 @@
+{
+  "name": "local-dafeiyu-persona",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "Dafeiyu persona presets, emotion sticker packs, and prompt helper for dsh-go",
+  "license": "MIT",
+  "scripts": {
+    "test": "node ../scripts/test.mjs unit local-dafeiyu-persona",
+    "test:unit": "node ../scripts/test.mjs unit local-dafeiyu-persona",
+    "verify": "npm run test:unit",
+    "test:contract": "node ../scripts/test.mjs contract local-dafeiyu-persona",
+    "check:contract": "node ../scripts/check.mjs . --load --app 1.0.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "大肥鱼人设",
+      "en": "Dafeiyu Persona"
+    },
+    "icon": "pet",
+    "wants": [
+      "draft"
+    ],
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "persona-insert",
+          "label": {
+            "zh": "鲸鱼娘",
+            "en": "Persona"
+          },
+          "icon": "pet"
+        }
+      ],
+      "panels": [
+        {
+          "id": "persona-hub",
+          "title": {
+            "zh": "大肥鱼人设库",
+            "en": "Dafeiyu Persona"
+          },
+          "icon": "pet",
+          "placement": [
+            "chat.panel",
+            "session.tab",
+            "features",
+            "plugin"
+          ]
+        }
+      ]
+    }
+  },
+  "private": true
+}

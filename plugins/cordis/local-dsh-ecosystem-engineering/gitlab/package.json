@@ -1,0 +1,14 @@
+{
+  "name": "@dsh-ecosystem/gitlab",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:unit": "npm test",
+    "verify": "npm run test:unit && node --check index.js"
+  }
+}

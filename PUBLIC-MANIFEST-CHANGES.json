@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "Prepare a GitHub source snapshot while preserving package-level npm safeguards",
+  "package_manifests": {
+    "count": 17,
+    "license": "MIT",
+    "license_files_included": true,
+    "private_true_retained": 17,
+    "private_meaning": "npm publication safeguard only; does not determine GitHub repository visibility",
+    "npm_publish_authorization": "not granted"
+  },
+  "rights_scope": {
+    "root_license": "MIT applies only to original material the copyright holder is authorized to license",
+    "plugin_components": 17,
+    "skill_bodies": 30,
+    "third_party_dependencies_and_materials": "retain their own licenses; no relicensing implied",
+    "excluded_unverified_materials": [
+      "5 Skill reference attachments with unverified redistribution rights",
+      "6 prior SVG icons replaced by candidate icons"
+    ]
+  },
+  "snapshot_exclusions": [
+    "Git history and Git metadata",
+    "node_modules and dependency directories",
+    "credentials, profiles, and private audit records"
+  ],
+  "remote_write": false
+}

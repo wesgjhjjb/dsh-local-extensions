@@ -1,0 +1,55 @@
+{
+  "name": "@local/dsh-local-model-timeouts",
+  "version": "0.1.5",
+  "type": "module",
+  "license": "MIT",
+  "description": "Per-provider stream idle timeout settings for DSH Web",
+  "icon": "./icon.svg",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./timeout-config": "./timeout-config.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client-source.js",
+    "icon.svg",
+    "timeout-config.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "scripts/*.mjs",
+    "tests/*.test.js",
+    "skills/dsh-local-model-timeouts/SKILL.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "build:check": "node scripts/build-client.mjs --check",
+    "test": "node --test tests/*.test.js",
+    "test:unit": "npm test",
+    "verify": "npm run build:check && npm run test:unit && node scripts/self-check.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings-models",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.7"
+  },
+  "private": true
+}

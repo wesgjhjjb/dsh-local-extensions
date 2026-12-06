@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": "FILES.json current public candidate snapshot",
+  "rootLicense": "LICENSE",
+  "rootGrant": "MIT for original content the copyright holder is authorized to license",
+  "packages": [
+    {
+      "name": "@local/ai-plugin-clinic",
+      "manifest": "plugins/cordis/ai-plugin-clinic/package.json",
+      "manifestSha256": "faf2c726a3cc470b2ffa012a39e76f14355f2498fc45765d83b84e570c411f37",
+      "licenseFile": "plugins/cordis/ai-plugin-clinic/LICENSE",
+      "licenseSha256": "bec36a89b8aff7b7a01fec5934b5109fbaa4f8acd683fd59cd9928434e70a835",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "@local/dafeiyu-market-governance",
+      "manifest": "plugins/cordis/dafeiyu-market-governance/package.json",
+      "manifestSha256": "31a0f10fb72f9f7d43a55573fbcac6ce4f0ff49324d2af68e1c23d8656e31ec4",
+      "licenseFile": "plugins/cordis/dafeiyu-market-governance/LICENSE",
+      "licenseSha256": "6c44e48b853e555aa546fe30f9a986a70971c3902dd5e758839f55b445f2b456",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "@local/dsh-local-model-timeouts",
+      "manifest": "plugins/cordis/dsh-local-model-timeouts/package.json",
+      "manifestSha256": "905b2e5e5944854d626c2a21566f4e2e480bbd5804b179e8613e34743ea9267c",
+      "licenseFile": "plugins/cordis/dsh-local-model-timeouts/LICENSE",
+      "licenseSha256": "798d3d8d46a43c92a0b177375b9aca0f6d422513f822f546cfe503ced3f271ef",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "@local/dsh-review-budget",
+      "manifest": "plugins/cordis/dsh-review-budget/package.json",
+      "manifestSha256": "965541d53a2e2c25e8e8eae23f6670970fd00843b0539e977df082226dc47848",
+      "licenseFile": "plugins/cordis/dsh-review-budget/LICENSE",
+      "licenseSha256": "42579eee53f87173006694a6690cac14896b1f1caf23bc78cb3fbf7a88546929",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-dsh-ecosystem-engineering",
+      "manifest": "plugins/cordis/local-dsh-ecosystem-engineering/package.json",
+      "manifestSha256": "394ebabdde13c37c983e0146a5de611e88ce27cdc0c87cfa66f3ea0278c3fc4c",
+      "licenseFile": "plugins/cordis/local-dsh-ecosystem-engineering/LICENSE",
+      "licenseSha256": "fabeb1976fe4524d4f67557281a3ca088fc5401f3d7a6d10a2d94cf38b6d608b",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-team-trigger",
+      "manifest": "plugins/cordis/local-team-trigger/package.json",
+      "manifestSha256": "0706bba13fe07e641094948decaf027f98d5340625fdf95337f07ba320234cbb",
+      "licenseFile": "plugins/cordis/local-team-trigger/LICENSE",
+      "licenseSha256": "9a5aa82c8a54734fcee2396213ac83a721ecbe8ba81d59e476c4478a30b431ed",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "@local/session-guard",
+      "manifest": "plugins/cordis/session-guard/package.json",
+      "manifestSha256": "0170d2c19228e2572d9083249d862f2df903aff545693d4ee1e9b30d1851442d",
+      "licenseFile": "plugins/cordis/session-guard/LICENSE",
+      "licenseSha256": "de6c4cc3ab797abb50463d32f8ceace775ce1803eeb09f1f574b15a170ae5a19",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-dafeiyu-asset-rights",
+      "manifest": "plugins/native/local-dafeiyu-asset-rights/package.json",
+      "manifestSha256": "234a852f2a5d88903da648dab1d4436d4963c4f4eb0c6c596b310754ac38fb63",
+      "licenseFile": "plugins/native/local-dafeiyu-asset-rights/LICENSE",
+      "licenseSha256": "5e0dc4e1895f4e22e827892f51ff745f7af4d53b6c722ed91309c9c1ae955a14",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-dafeiyu-manifest-audit",
+      "manifest": "plugins/native/local-dafeiyu-manifest-audit/package.json",
+      "manifestSha256": "d9a6e8a879da96a4aa6f5e304e366735d367be83c65aed3ee12dc00df66ed94b",
+      "licenseFile": "plugins/native/local-dafeiyu-manifest-audit/LICENSE",
+      "licenseSha256": "8fd488d5901bef4c83238c080b1d50bf10a8d64bda39567322034c0379e9e532",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-dafeiyu-memory-interchange",
+      "manifest": "plugins/native/local-dafeiyu-memory-interchange/package.json",
+      "manifestSha256": "b8939db91db408b740c3a6e7ee318c33d104866ae60d562b202204535cca93af",
+      "licenseFile": "plugins/native/local-dafeiyu-memory-interchange/LICENSE",
+      "licenseSha256": "8e9d858a3a25c25521bc80c19f3876705564b9d6bcbd2b00fb925d71fd42a58c",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-dafeiyu-persona",
+      "manifest": "plugins/native/local-dafeiyu-persona/package.json",
+      "manifestSha256": "88f7f08c82982d32fbb8a79886a8779c6de1cd0ad7897bc813117aa8bc8470e9",
+      "licenseFile": "plugins/native/local-dafeiyu-persona/LICENSE",
+      "licenseSha256": "f798064731c54c8ee3db10cc6ace92c084781533b11ac1280b4951dd551ba358",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-dafeiyu-skill-lock",
+      "manifest": "plugins/native/local-dafeiyu-skill-lock/package.json",
+      "manifestSha256": "a9ba788ce113420d84950b17c8636d8ee6325fe220e17e2ac8d0dbb0863f29f2",
+      "licenseFile": "plugins/native/local-dafeiyu-skill-lock/LICENSE",
+      "licenseSha256": "4c0dc1ad73ece0ada0ee1056f533961b9d987bab47095e3943a27ade4313139b",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-presend-redact",
+      "manifest": "plugins/native/local-presend-redact/package.json",
+      "manifestSha256": "6580df901c1a0950a53f7987b2e906560559c9a70fa761ee06294f0a61cd6a5b",
+      "licenseFile": "plugins/native/local-presend-redact/LICENSE",
+      "licenseSha256": "9f3bb6ba02f13d6ef5c4b7213d50daddc6ea49d7bf8f276b1b632ed92a62aaff",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-roundtable",
+      "manifest": "plugins/native/local-roundtable/package.json",
+      "manifestSha256": "c2a94d335379ca866bc963eb2920a31d1512d3ccd8030022f48db7e95c2185ff",
+      "licenseFile": "plugins/native/local-roundtable/LICENSE",
+      "licenseSha256": "ea696f0fc9c427cae3aeef2705a719d4ea77a3413881fbe2e558d0966b66e837",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-skill-bench",
+      "manifest": "plugins/native/local-skill-bench/package.json",
+      "manifestSha256": "cb497c143c83ab48d29f3cfee2c40657fb8d72ac9ccdbbe061721cc5abe2c32f",
+      "licenseFile": "plugins/native/local-skill-bench/LICENSE",
+      "licenseSha256": "e7901dea8b2fdd05835ab7204c8ad57e972732ec79c538e55c1b5d3168b8cd13",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-skill-diagnostics",
+      "manifest": "plugins/native/local-skill-diagnostics/package.json",
+      "manifestSha256": "365246fb93316ad0710f772904fd3d8a39ca158f34ad80487b712c58c53fbd4f",
+      "licenseFile": "plugins/native/local-skill-diagnostics/LICENSE",
+      "licenseSha256": "0dbf1cadbf87e8beb8bcc2b088ff71166cc062042dcaf6091d687bd58576ced9",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-team-board",
+      "manifest": "plugins/native/local-team-board/package.json",
+      "manifestSha256": "67653b812ba1cb2f7048334a2ef35d508dc5a70c48b8c52b1116b97be3aef980",
+      "licenseFile": "plugins/native/local-team-board/LICENSE",
+      "licenseSha256": "35a2109d43149eef32722a738b3fb13eef54f8f7e29339cc36bcc95e8b334187",
+      "declaredLicense": "MIT"
+    }
+  ],
+  "skillBodies": [
+    {
+      "path": "skills/agent-architecture-design/SKILL.md",
+      "sha256": "18357cf30249b086808afa11a783a078f5ab1457f1d7b1e3f0b421cf104a2783",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/agent-browser/SKILL.md",
+      "sha256": "f55cdddb417190ff585066a301c9efcd10578cfd5263ec26d2d02c11bcdc3c67",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/agent-implementation-guide/SKILL.md",
+      "sha256": "a214034eceef85af7ad70d8d961b07992b537bb24995bcab95d00a848e8984f9",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/agent-memory-design/SKILL.md",
+      "sha256": "87941d9605b83c9dd48cc39ce9559540a7ba006c43948dfad0ca8a82b1034aa7",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/customer-support-agent-blueprint/SKILL.md",
+      "sha256": "bf71055bbadd19321374ed67ca67c9abd6d3b14f91394506ccfdf0a58e41c563",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dafeiyu-asset-rights-audit/SKILL.md",
+      "sha256": "6d6b6d86bc70813347a88b44cc276337f9298b479658f78f4255aec4df86f6e5",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/docker-ci-deploy/SKILL.md",
+      "sha256": "252ed45cdb78ae096540c7d82006e723e46cfb1df526d970ea6fb1140013716d",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-agent-boost/SKILL.md",
+      "sha256": "aed4f3959cbc3c56cb700868cb1fb153d3764b176aa6e146d5b21703b6383d69",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-claim-citation-verification/SKILL.md",
+      "sha256": "61fe19507473b653282ecd71d07eda47aa1c10ab4f788b8d069b052a17c093f2",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-context-stewardship/SKILL.md",
+      "sha256": "629ef256eee2a23cab7dac3e285c6038d48e4938c29a04258b43000ef2664dd1",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-evidence-research/SKILL.md",
+      "sha256": "c7cc977dcb67e3d14dae43a107c9b73ac319c3b737aec5fc704559a50cd0dc45",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-feedback-analysis/SKILL.md",
+      "sha256": "5389a94f8310e974f3bb738daf0abc2f4ed2d5a0018864b3c648559808262847",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-host-gap-workarounds/SKILL.md",
+      "sha256": "c9abdaa5c0be12681392cef275f76eb510a44daa8ff75c8039ab12aad16026a0",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-local-model-timeouts/SKILL.md",
+      "sha256": "f4b7a5f0edf6e21f5c646b18aad16f841fae53eed2b7b5b082460f7601744519",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-long-session-handoff/SKILL.md",
+      "sha256": "d2e6a9415b3b7552b79464cb4975987f98281fa0aa5d16e8feae649c0f57c5f9",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-memory-interchange/SKILL.md",
+      "sha256": "14c9dff8721f8c673f8eccab9d0ac3546c8ce8621d34c24b6c83ef16f47182af",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-org-policy-audit/SKILL.md",
+      "sha256": "6c0a629e7c18c8e6fa9d9c10f851d362c441a05d82e6a58300786164e94601b5",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-persistent-host-async/SKILL.md",
+      "sha256": "ef2c3e4db11452e5f81ec0ceb5ec6c1c388a61299463b80ac621ef3a72adc3f7",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-plugin-upgrade-preflight/SKILL.md",
+      "sha256": "9bff402e1360696fd3a605f875738e4756a8a1b9c840c06570a32f1cfd2c7cd4",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-pre-change-recovery/SKILL.md",
+      "sha256": "6bacfc62bd523b90af8bad3b631e8495d3055640fbb327c0f02bf3b3715ce8a3",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/dsh-tool-orchestration/SKILL.md",
+      "sha256": "70d57e92550acaa4c34d530cc22404f104142b11fc198bae68f68497eefd0f4d",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/find-skills/SKILL.md",
+      "sha256": "83d94ead049f9ac299027a82e883e2baaf89b7cc8ed0b424b98f42bf91f899c4",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/flutter-mobile-debugging/SKILL.md",
+      "sha256": "efd23edb45fa8f38cd3f6c630702c207fb0f392233b7abb392eb270311910274",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/magpie-desktop-guide/SKILL.md",
+      "sha256": "0f47f17c91dd7651b039e84aa3d34992d120f2b94c578429f2fd4d77e70cb0d5",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/mcp-builder/SKILL.md",
+      "sha256": "35b075c6101c91b510f77a000cc251f7de71abbe11fe26f690cb87f5a541b824",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/multi-agent-system-design/SKILL.md",
+      "sha256": "4ca2190d7be78352bd491119f345060b801485cae93d22e2a2d5a734911dc403",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/prd-and-user-stories/SKILL.md",
+      "sha256": "65755fca1c110f826c44bcff9ecd9a2ad8da3cf83fb784bdb9627bfb03102f66",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/remotion-video-pipeline/SKILL.md",
+      "sha256": "fd5c0ec11970e38daa7c5b3212b331707b74a7444b1ae0ec7a6c6f6a536c1dab",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/skill-security-audit/SKILL.md",
+      "sha256": "a98ebe09334573776842e6ea2a07b1356ec83243cc30fc3b0f90fa4c91fdb559",
+      "authorization": "user-confirmed original Skill body, MIT"
+    },
+    {
+      "path": "skills/sqlite-orm-migrations/SKILL.md",
+      "sha256": "4547ffdd006e9220823c52ee45dc917a37d384d5f87cae2587d1075e04bc1890",
+      "authorization": "user-confirmed original Skill body, MIT"
+    }
+  ],
+  "thirdPartyAndOtherMaterial": "Excluded from this scope declaration; retain the license and rights status stated by each included notice or source. No package dependency or separately sourced expression is relicensed by this file.",
+  "excludedFromCandidate": [
+    "5 skill reference attachments with unverified redistribution rights",
+    "6 replaced prior SVG icons",
+    "Git history",
+    "node_modules and dependency directories",
+    "credentials, profiles, private audit records"
+  ]
+}

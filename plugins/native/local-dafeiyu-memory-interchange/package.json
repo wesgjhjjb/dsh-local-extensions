@@ -1,0 +1,70 @@
+{
+  "name": "local-dafeiyu-memory-interchange",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "Read-only memory export inventory and dry-run planner for the dsh-go native panel",
+  "license": "MIT",
+  "files": [
+    "lib/",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node ../scripts/test.mjs unit local-dafeiyu-memory-interchange",
+    "test:unit": "node ../scripts/test.mjs unit local-dafeiyu-memory-interchange",
+    "verify": "npm run test:unit",
+    "test:contract": "node ../scripts/test.mjs contract local-dafeiyu-memory-interchange",
+    "check:contract": "node ../scripts/check.mjs . --load --app 1.0.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "记忆迁移计划",
+      "en": "Memory plan"
+    },
+    "icon": "archive",
+    "capabilities": [
+      "files"
+    ],
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "memory-plan-pick",
+          "label": {
+            "zh": "记忆盘点",
+            "en": "Plan"
+          },
+          "icon": "archive",
+          "requires": [
+            "files"
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "id": "memory-plan",
+          "title": {
+            "zh": "记忆迁移计划",
+            "en": "Memory plan"
+          },
+          "icon": "archive",
+          "placement": [
+            "session.tab",
+            "features"
+          ],
+          "presentation": "page"
+        }
+      ]
+    }
+  },
+  "private": true
+}

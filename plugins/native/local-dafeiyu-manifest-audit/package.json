@@ -1,0 +1,73 @@
+{
+  "name": "local-dafeiyu-manifest-audit",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Manifest-only, read-only diagnostics for dsh-go. Analyses package.json, package-lock.json and profile JSON that the user picks: duplicate packages, version mismatches, missing DSH compatibility fields, repeated contribution ids. Not a runtime health check — it does not load, run or sandbox any plugin.",
+  "main": "lib/index.js",
+  "files": [
+    "lib/manifest-audit.js",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node ../scripts/test.mjs unit local-dafeiyu-manifest-audit",
+    "check": "node ../scripts/check.mjs . --load --app 1.0.19",
+    "verify": "npm run test:unit",
+    "verify:contract": "npm run test:contract && npm run check:contract",
+    "test:unit": "node ../scripts/test.mjs unit local-dafeiyu-manifest-audit",
+    "test:contract": "node ../scripts/test.mjs contract local-dafeiyu-manifest-audit",
+    "check:contract": "node ../scripts/check.mjs . --load --app 1.0.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "清单诊断",
+      "en": "Manifest audit"
+    },
+    "icon": "document",
+    "capabilities": [
+      "files"
+    ],
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "pick-manifests",
+          "label": {
+            "zh": "清单诊断",
+            "en": "Audit"
+          },
+          "icon": "document",
+          "panel": "manifests",
+          "requires": [
+            "files"
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "id": "manifests",
+          "title": {
+            "zh": "清单诊断",
+            "en": "Manifest audit"
+          },
+          "icon": "document",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        }
+      ]
+    }
+  },
+  "private": true
+}

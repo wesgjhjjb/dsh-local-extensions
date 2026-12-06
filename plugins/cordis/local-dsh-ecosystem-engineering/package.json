@@ -1,0 +1,56 @@
+{
+  "name": "local-dsh-ecosystem-engineering",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./host/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./compatibility": "./compatibility/index.js",
+    "./characters": "./characters/index.js",
+    "./gitlab": "./gitlab/index.js"
+  },
+  "files": [
+    "host/",
+    "compatibility/",
+    "gitlab/",
+    "characters/",
+    "locale/",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "GLOSSARY.md",
+    "DESIGN.md",
+    "verify.mjs",
+    "cli.mjs",
+    "install.mjs",
+    "verify-install.mjs",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node verify.mjs",
+    "test:unit": "npm test",
+    "verify": "npm run test:unit",
+    "test:install": "node verify-install.mjs"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-skill-filesystem": "0.2.2-rc.1",
+    "@deepseek-ai/schemastery": "3.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.1.0",
+    "@deepseek-ai/dsh-skill": "0.2.2-rc.1",
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.1"
+  },
+  "engines": {
+    "node": ">=24",
+    "dsh": "0.2.2-rc.1"
+  },
+  "private": true
+}

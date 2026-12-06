@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session guard",
+    "description": "Warns before long sessions and prepares a reviewed handoff draft."
+  }
+}

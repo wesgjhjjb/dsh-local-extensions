@@ -1,0 +1,4 @@
+- insert:
+    - id: ai-plugin-clinic
+      name: '@local/ai-plugin-clinic/visual'
+      config: {}

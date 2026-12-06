@@ -1,0 +1,14 @@
+{
+  "name": "@dsh-ecosystem/characters",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:unit": "npm test",
+    "verify": "npm run test:unit && node --check index.js"
+  }
+}

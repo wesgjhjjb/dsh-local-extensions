@@ -1,0 +1,4 @@
+# id: any unique id; name: must equal "name" in package.json.
+- insert:
+    - id: local-dafeiyu-manifest-audit
+      name: local-dafeiyu-manifest-audit

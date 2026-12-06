@@ -1,0 +1,62 @@
+{
+  "name": "local-presend-redact",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "Explicit pre-send secret redactor and plugin/skill token overhead estimator for dsh-go",
+  "license": "MIT",
+  "scripts": {
+    "test": "node ../scripts/test.mjs unit local-presend-redact",
+    "test:unit": "node ../scripts/test.mjs unit local-presend-redact",
+    "verify": "npm run test:unit",
+    "test:contract": "node ../scripts/test.mjs contract local-presend-redact",
+    "check:contract": "node ../scripts/check.mjs . --load --app 1.0.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "脱敏与开销",
+      "en": "Redact & Cost"
+    },
+    "icon": "warning",
+    "wants": [
+      "draft"
+    ],
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "redact-draft",
+          "label": {
+            "zh": "草稿脱敏",
+            "en": "Redact"
+          },
+          "icon": "warning"
+        }
+      ],
+      "panels": [
+        {
+          "id": "overhead-audit",
+          "title": {
+            "zh": "插件与Skill开销估算",
+            "en": "Overhead Audit"
+          },
+          "icon": "chart",
+          "placement": [
+            "session.tab",
+            "features",
+            "plugin"
+          ]
+        }
+      ]
+    }
+  },
+  "private": true
+}

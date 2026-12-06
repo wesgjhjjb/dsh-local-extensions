@@ -1,0 +1,21 @@
+{
+  "name": "local-team-trigger",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/registration.test.mjs",
+    "test:unit": "node --test test/registration.test.mjs",
+    "verify": "npm run test:unit"
+  }
+}

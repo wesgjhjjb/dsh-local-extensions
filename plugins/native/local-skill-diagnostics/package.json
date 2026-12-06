@@ -1,0 +1,60 @@
+{
+  "name": "local-skill-diagnostics",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "Detect silently dropped DSH skills (invalid frontmatter) and supply-chain risks",
+  "license": "MIT",
+  "scripts": {
+    "test": "node ../scripts/test.mjs unit local-skill-diagnostics",
+    "test:unit": "node ../scripts/test.mjs unit local-skill-diagnostics",
+    "verify": "npm run test:unit",
+    "test:contract": "node ../scripts/test.mjs contract local-skill-diagnostics",
+    "check:contract": "node ../scripts/check.mjs . --load --app 1.0.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "Skill 体检",
+      "en": "Skill Diagnostics"
+    },
+    "icon": "bug",
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "skill-diag-open",
+          "label": {
+            "zh": "Skill体检",
+            "en": "SkillChk"
+          },
+          "icon": "bug",
+          "panel": "skill-diag"
+        }
+      ],
+      "panels": [
+        {
+          "id": "skill-diag",
+          "title": {
+            "zh": "Skill 诊断",
+            "en": "Skill Check"
+          },
+          "icon": "bug",
+          "placement": [
+            "session.tab",
+            "features",
+            "plugin"
+          ]
+        }
+      ]
+    }
+  },
+  "private": true
+}

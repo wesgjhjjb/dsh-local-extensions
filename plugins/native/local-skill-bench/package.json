@@ -1,0 +1,117 @@
+{
+  "name": "local-skill-bench",
+  "version": "0.2.2",
+  "type": "module",
+  "main": "lib/index.js",
+  "bin": {
+    "skill-bench": "bin/skill-bench.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "lib/case-suite.js",
+    "lib/json-data.js",
+    "lib/host-adapter.js",
+    "lib/http.js",
+    "lib/importer.js",
+    "lib/kernel.js",
+    "lib/report.js",
+    "lib/store.js",
+    "lib/views.js",
+    "lib/workbench-data.js",
+    "lib/workbench.js",
+    "bin/",
+    "client-src/",
+    "build-client.mjs",
+    "scripts/check.mjs",
+    "examples/",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "GLOSSARY.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "build": "node build-client.mjs",
+    "build:check": "node build-client.mjs --check",
+    "test": "node ../scripts/test.mjs unit local-skill-bench",
+    "check": "node scripts/check.mjs",
+    "format": "prettier --write 'client-src/**/*.{js,css}' 'lib/{case-suite,host-adapter,http,importer,index,json-data,kernel,report,store,views,workbench-data,workbench}.js' 'bin/**/*.mjs' 'scripts/**/*.mjs' 'test/**/*.test.js' README.md GLOSSARY.md package.json build-client.mjs",
+    "format:check": "prettier --check 'client-src/**/*.{js,css}' 'lib/{case-suite,host-adapter,http,importer,index,json-data,kernel,report,store,views,workbench-data,workbench}.js' 'bin/**/*.mjs' 'scripts/**/*.mjs' 'test/**/*.test.js' README.md GLOSSARY.md package.json build-client.mjs",
+    "test:unit": "node ../scripts/test.mjs unit local-skill-bench",
+    "verify": "npm run build:check && npm run check && npm run format:check && npm run test:unit",
+    "test:contract": "node ../scripts/test.mjs contract local-skill-bench",
+    "check:contract": "node ../scripts/check.mjs . --load --app 1.0.19"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "Skill 验货台",
+      "en": "Skill Bench"
+    },
+    "icon": "skill",
+    "wants": [
+      "draft"
+    ],
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "bench-open",
+          "label": "Skill验货",
+          "icon": "skill",
+          "effect": {
+            "type": "open",
+            "page": "panel:bench"
+          }
+        },
+        {
+          "id": "bench-import-draft",
+          "label": "导入Skill路径",
+          "icon": "folder"
+        }
+      ],
+      "panels": [
+        {
+          "id": "bench",
+          "title": "Skill 验货台",
+          "icon": "skill",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel",
+            "plugin"
+          ]
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "esbuild": "0.27.7",
+    "prettier": "3.6.2"
+  },
+  "license": "MIT",
+  "private": true
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: local-presend-redact
+      name: local-presend-redact

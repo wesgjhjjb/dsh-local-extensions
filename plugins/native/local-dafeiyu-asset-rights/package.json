@@ -1,0 +1,72 @@
+{
+  "name": "local-dafeiyu-asset-rights",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "description": "Deterministic licence record for user-picked gallery and asset files. Reads only the files you pick, hashes them, and records code-vs-asset licence layers with explicit unknown/hold states. No network, no downloads, no legal advice.",
+  "files": [
+    "lib/",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node ../scripts/test.mjs unit local-dafeiyu-asset-rights",
+    "check": "node ../scripts/check.mjs . --load --json --app 1.0.19",
+    "verify": "npm run test:unit",
+    "verify:contract": "npm run test:contract && npm run check:contract",
+    "test:unit": "node ../scripts/test.mjs unit local-dafeiyu-asset-rights",
+    "test:contract": "node ../scripts/test.mjs contract local-dafeiyu-asset-rights",
+    "check:contract": "node ../scripts/check.mjs . --load --app 1.0.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "素材许可",
+      "en": "Asset rights"
+    },
+    "icon": "bookmark",
+    "capabilities": [
+      "files"
+    ],
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "pick-rights",
+          "label": {
+            "zh": "素材许可",
+            "en": "Rights"
+          },
+          "icon": "bookmark",
+          "panel": "asset-rights",
+          "requires": [
+            "files"
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "id": "asset-rights",
+          "title": {
+            "zh": "素材许可清单",
+            "en": "Asset rights"
+          },
+          "icon": "bookmark",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        }
+      ]
+    }
+  },
+  "private": true
+}
