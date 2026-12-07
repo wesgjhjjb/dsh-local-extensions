@@ -1,0 +1,11 @@
+{
+  "name": "scout-ai-search",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scout AI research browser for DeepSeek Harness.",
+  "license": "MIT",
+  "exports": {".": "./host/index.js", "./client": "./client.js", "./package.json": "./package.json"},
+  "files": ["host/index.js", "client.js", "cordis.patch.yml", "dsh.plugin.json", "icon.svg", "README.md", "CHANGELOG.md", "LICENSE"],
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}, "client": {"platform": "web", "immediately": true}}
+}

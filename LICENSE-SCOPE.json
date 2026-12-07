@@ -139,6 +139,22 @@
       "licenseFile": "plugins/native/local-team-board/LICENSE",
       "licenseSha256": "35a2109d43149eef32722a738b3fb13eef54f8f7e29339cc36bcc95e8b334187",
       "declaredLicense": "MIT"
+    },
+    {
+      "name": "scout-ai-search",
+      "manifest": "plugins/cordis/scout-ai-search/package.json",
+      "manifestSha256": "12612e31fe0a137964755e5a63f1e1f5a026706ea6005c9a42fd1b970a15456b",
+      "licenseFile": "plugins/cordis/scout-ai-search/LICENSE",
+      "licenseSha256": "e118acba5c38519b5ed8bb02781f978e52795f73d05145c5ba2cf3fe5dc93a50",
+      "declaredLicense": "MIT"
+    },
+    {
+      "name": "local-scout-ai-search",
+      "manifest": "plugins/native/local-scout-ai-search/package.json",
+      "manifestSha256": "560cee449d65c56d00828272a3fda5da875d196048e6f29740f7b0fc2fc053e8",
+      "licenseFile": "plugins/native/local-scout-ai-search/LICENSE",
+      "licenseSha256": "e118acba5c38519b5ed8bb02781f978e52795f73d05145c5ba2cf3fe5dc93a50",
+      "declaredLicense": "MIT"
     }
   ],
   "skillBodies": [
