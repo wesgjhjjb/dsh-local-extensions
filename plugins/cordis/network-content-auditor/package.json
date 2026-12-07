@@ -1,0 +1,27 @@
+{
+  "name": "@local/network-content-auditor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Audits cybersecurity video transcripts and claims with OSI-aware explanations.",
+  "exports": {
+    ".": "./server.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "server.js",
+    "audit.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "tests/*.test.js",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

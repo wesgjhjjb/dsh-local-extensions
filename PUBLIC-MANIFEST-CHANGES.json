@@ -2,16 +2,16 @@
   "schema_version": 1,
   "operation": "Prepare a GitHub source snapshot while preserving package-level npm safeguards",
   "package_manifests": {
-    "count": 17,
+    "count": 21,
     "license": "MIT",
     "license_files_included": true,
-    "private_true_retained": 17,
+    "private_true_retained": 21,
     "private_meaning": "npm publication safeguard only; does not determine GitHub repository visibility",
     "npm_publish_authorization": "not granted"
   },
   "rights_scope": {
     "root_license": "MIT applies only to original material the copyright holder is authorized to license",
-    "plugin_components": 17,
+    "plugin_components": 21,
     "skill_bodies": 30,
     "third_party_dependencies_and_materials": "retain their own licenses; no relicensing implied",
     "excluded_unverified_materials": [

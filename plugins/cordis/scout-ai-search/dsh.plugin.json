@@ -1,0 +1,8 @@
+{
+  "id": "scout-ai-search",
+  "version": "0.1.0",
+  "description": "A source-first AI search browser workspace for DeepSeek Harness.",
+  "engines": {"dsh": ">=0.2.1-rc.2"},
+  "contributes": {"tools": [], "mcp": [], "commands": ["scout.open"], "skills": []},
+  "keywords": ["dsh", "dsh-plugin", "ai-search", "research", "browser", "citations"]
+}

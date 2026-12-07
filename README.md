@@ -14,7 +14,7 @@
 
 ## 内容
 
-- 17 个插件：10 个带 dshGo 原生清单，7 个 Cordis-only bundle。
+- 21 个插件：13 个带 dshGo 原生清单（含 Scout 与网络内容审计手机版），8 个 Cordis-only bundle（含 Scout 与网络内容审计桌面版）；手机插件最低 App 版本为 1.0.19。
 - 30 个有本地创作记录的 Skill。
 - 改编、第三方或来源待核技能未纳入首发。
 
@@ -22,7 +22,9 @@
 
 | 插件 | 版本 | 类型 | 许可 |
 | --- | --- | --- | --- |
-| [@local/ai-plugin-clinic](plugins/cordis/ai-plugin-clinic) | 1.1.0 | Cordis | MIT |
+| [@local/network-content-auditor](plugins/cordis/network-content-auditor) | 0.1.0 | Cordis | MIT |
+| [local-network-content-auditor](plugins/native/local-network-content-auditor) | 0.1.0 | dsh-go native | MIT |
+| [local-scout-ai-search](plugins/native/local-scout-ai-search) | 0.1.0 | dsh-go native | MIT |
 | [@local/dafeiyu-market-governance](plugins/cordis/dafeiyu-market-governance) | 0.2.0 | Cordis | MIT |
 | [@local/dsh-local-model-timeouts](plugins/cordis/dsh-local-model-timeouts) | 0.1.5 | Cordis | MIT |
 | [@local/dsh-review-budget](plugins/cordis/dsh-review-budget) | 0.1.6 | Cordis | MIT |

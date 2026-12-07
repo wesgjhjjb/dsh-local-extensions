@@ -1,0 +1,22 @@
+{
+  "name": "local-scout-ai-search",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-native Scout research panel for dsh-go.",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}},
+  "engines": {"dsh": ">=0.2.1-rc.2 <0.3.0-0"},
+  "files": ["package.json", "lib/index.js", "README.md", "LICENSE", "test/logic.test.js"],
+  "dshGo": {
+    "v": 1,
+    "minApp": "1.0.19",
+    "title": {"zh": "Scout 搜索", "en": "Scout Search"},
+    "icon": "search",
+    "contributes": {
+      "composer.tools": [{"id": "open", "label": {"zh": "Scout", "en": "Scout"}, "icon": "search", "panel": "search"}],
+      "panels": [{"id": "search", "title": {"zh": "Scout 研究", "en": "Scout Research"}, "icon": "search", "placement": ["session.tab", "features"], "presentation": "page"}]
+    }
+  }
+}

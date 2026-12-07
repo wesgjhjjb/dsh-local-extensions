@@ -9,18 +9,18 @@
     },
     {
       "path": "LICENSE-SCOPE.json",
-      "bytes": 14249,
-      "sha256": "6ce3b84f10eb4e02c53e2f490b6ca3a8d4bf37abf3ae8c6ed58f121f3dd45780"
+      "bytes": 15892,
+      "sha256": "c1a07b175b1a6f1d78022167f35229ff9b13e44cbd081bfafeea249a91420dc4"
     },
     {
       "path": "PUBLIC-MANIFEST-CHANGES.json",
       "bytes": 1069,
-      "sha256": "5bc21bc7ba143eb9e569dfa667261d6394d7e8ff1f29af87dbc5f9e508620f52"
+      "sha256": "dd71df214c2bd06403aa895eba2a6fa7fcf3b6fe46b7bab204f4f9a3096d185b"
     },
     {
       "path": "README.md",
-      "bytes": 7183,
-      "sha256": "33022d446848485cb8c2fd74ccf805fd83b9df310dbf6b3b63f740b236136fd5"
+      "bytes": 7539,
+      "sha256": "285fdb6757d5a1d1a44bc4723154508bce48a7f8ea9f7492e17890abb9b94afb"
     },
     {
       "path": "docs/first-install.md",
@@ -808,6 +808,101 @@
       "sha256": "5cd29b2bc7258ed4590b1d0db22f4812b1c2d303f01f578e76521e514acc22aa"
     },
     {
+      "path": "plugins/cordis/network-content-auditor/LICENSE",
+      "bytes": 1068,
+      "sha256": "0b020f42b25a12e0184ea30f6db92999d111158527a4ef0ef0a7c3e462ce757a"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/README.md",
+      "bytes": 1052,
+      "sha256": "901c228a700aa1254b0e11f80c3d4fea8b72c70ee8d9884aec0886090633c628"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/audit.js",
+      "bytes": 7009,
+      "sha256": "e50c160064555d192e08a49ed373c3df349907cf7aff659b19a093ae6ef2c177"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/cordis.patch.yml",
+      "bytes": 545,
+      "sha256": "df091838787e23c23ecdc1eac57a601e72e70b849f0aa966b5ffd862f8ae0c88"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/icon.svg",
+      "bytes": 351,
+      "sha256": "24b54e04260502ce36d34dab0c24dd8643fb21f8d4709e6ed5d839a7363e4ce0"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/locale/en.json",
+      "bytes": 193,
+      "sha256": "945294f8d2c80b22c3d3810915d6c07929e96cf0316c215d2d36544e7503d6d5"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/locale/zh.json",
+      "bytes": 190,
+      "sha256": "ad04c3f45dbc9364cd5ed995529500f112549e64bc06ff5f56a920759e988271"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/package.json",
+      "bytes": 560,
+      "sha256": "1e669c3a5f6f56cbde265bb46d2f26c5985cdd545204209f3cfae3d69dfc0df3"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/server.js",
+      "bytes": 2307,
+      "sha256": "439a21bce5260b5e2ec21fdd4976647b8aa980a5292ee226174285c053a72a10"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/tests/audit.test.js",
+      "bytes": 1270,
+      "sha256": "87fb9fded682d4db2ef0d610f84b7cf04c453a8a5bce14f508a291055d261c6b"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/CHANGELOG.md",
+      "bytes": 153,
+      "sha256": "fd8c204cc5d53e47e78b0200d6bacfe247f64eafa57924e263c6dad8073db60f"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/LICENSE",
+      "bytes": 1085,
+      "sha256": "e118acba5c38519b5ed8bb02781f978e52795f73d05145c5ba2cf3fe5dc93a50"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/README.md",
+      "bytes": 1132,
+      "sha256": "f14ef2a9a2212814c13009a4c6e66c3837652405ef3bd6528d9825552519792c"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/client.js",
+      "bytes": 8341,
+      "sha256": "ed4d1ee0ae7007b00f8a7c1823b8c5cf73d9261f4820b8bf1839d5379739069c"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/cordis.patch.yml",
+      "bytes": 100,
+      "sha256": "5cf39c4841a21f462a65d749505d4a49730a5b70ad79005de4d861088de66348"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/dsh.plugin.json",
+      "bytes": 346,
+      "sha256": "3af96681f2813996a9d23513b1f34bb09ac1b616aaa51259a3ca5d4ca2f88ac6"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/host/index.js",
+      "bytes": 196,
+      "sha256": "dea4a49217bed093dbd5893625cc1337a9b58af995767607fa1dcc8a94a5ee52"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/icon.svg",
+      "bytes": 215,
+      "sha256": "03eaadbba4f3084c385e05b97c0c967d109d182e46bbf9bd6e6986872e270f8e"
+    },
+    {
+      "path": "plugins/cordis/scout-ai-search/package.json",
+      "bytes": 523,
+      "sha256": "12612e31fe0a137964755e5a63f1e1f5a026706ea6005c9a42fd1b970a15456b"
+    },
+    {
       "path": "plugins/cordis/session-guard/LICENSE",
       "bytes": 1090,
       "sha256": "de6c4cc3ab797abb50463d32f8ceace775ce1803eeb09f1f574b15a170ae5a19"
@@ -1153,6 +1248,41 @@
       "sha256": "2e6b56ed9a26eec57c559040060fb3450810d861b548373c02ca2f5b2f8e2933"
     },
     {
+      "path": "plugins/native/local-network-content-auditor/LICENSE",
+      "bytes": 1068,
+      "sha256": "0b020f42b25a12e0184ea30f6db92999d111158527a4ef0ef0a7c3e462ce757a"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/README.md",
+      "bytes": 832,
+      "sha256": "59d5fffeb8dbcbb174e6a1714078133fca89a36a330257417cedf3cee9fb42cf"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/cordis.patch.yml",
+      "bytes": 97,
+      "sha256": "24b8fa1acc0448ac2acc4bd2759fae565e9731746bc1641c2f20bd9b8d110ef5"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/lib/audit.js",
+      "bytes": 7009,
+      "sha256": "e50c160064555d192e08a49ed373c3df349907cf7aff659b19a093ae6ef2c177"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/lib/index.js",
+      "bytes": 2678,
+      "sha256": "0cdad5eabd2683ddbd41eadffdd8d2e0c0b6f7e13ac737cb4e70dfb2a756c382"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/package.json",
+      "bytes": 921,
+      "sha256": "56b544e338cdd8a81eb0c772bfef9a136a4975ac2e11099777a6c2ad30d0f88a"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/test/audit.test.js",
+      "bytes": 691,
+      "sha256": "5d5b604e3cc37e532f9ab7a50af80775c23cb7f4f3fa9e5ce88a79ca233af775"
+    },
+    {
       "path": "plugins/native/local-presend-redact/LICENSE",
       "bytes": 1090,
       "sha256": "9f3bb6ba02f13d6ef5c4b7213d50daddc6ea49d7bf8f276b1b632ed92a62aaff"
@@ -1238,6 +1368,36 @@
       "sha256": "0d25b05eadc47be149ac9ef31d3069d412d38fe29fd9afb69ffb516c59878f52"
     },
     {
+      "path": "plugins/native/local-scout-ai-search/LICENSE",
+      "bytes": 1085,
+      "sha256": "e118acba5c38519b5ed8bb02781f978e52795f73d05145c5ba2cf3fe5dc93a50"
+    },
+    {
+      "path": "plugins/native/local-scout-ai-search/README.md",
+      "bytes": 1269,
+      "sha256": "651b2cd5a6822d18dc433902d81f64df14b29244bb748c0bf27ecefdfdb601c8"
+    },
+    {
+      "path": "plugins/native/local-scout-ai-search/cordis.patch.yml",
+      "bytes": 81,
+      "sha256": "1269dc04bf70205bd4440e2bded5cf1d201e05da37b1c60da717ca040e35ae6d"
+    },
+    {
+      "path": "plugins/native/local-scout-ai-search/lib/index.js",
+      "bytes": 5190,
+      "sha256": "260cf0659377a0e187d48a95c625f68e8e521f95f726b92e2aba2e9a808af5c2"
+    },
+    {
+      "path": "plugins/native/local-scout-ai-search/package.json",
+      "bytes": 862,
+      "sha256": "560cee449d65c56d00828272a3fda5da875d196048e6f29740f7b0fc2fc053e8"
+    },
+    {
+      "path": "plugins/native/local-scout-ai-search/test/logic.test.js",
+      "bytes": 1128,
+      "sha256": "3fe0905f10803fbc9fc3da3b5a8d72b30cf3e0059aae76ed55b3b3d9d1610b28"
+    },
+    {
       "path": "plugins/native/local-skill-bench/.gitignore",
       "bytes": 40,
       "sha256": "beb7c23ea201571a8b7e603ffe11a70b66cdfc36af1bd54d7a3c017222b5f6da"
@@ -1298,6 +1458,11 @@
       "sha256": "7cb294731684a0bd8032f9641010c8fe09f63199a73d82fba4f17f7ff231723c"
     },
     {
+      "path": "plugins/native/local-skill-bench/client-src/views.js",
+      "bytes": 367,
+      "sha256": "f120310274bd894396d6cc6adfc26a496bd924947bd440535260c3edbe35b283"
+    },
+    {
       "path": "plugins/native/local-skill-bench/client-src/views/objects.js",
       "bytes": 4479,
       "sha256": "63c2fd0f188337ff1925b49bad74bc154062637223f728d161406a8bdc1a6319"
@@ -1316,11 +1481,6 @@
       "path": "plugins/native/local-skill-bench/client-src/views/shared.js",
       "bytes": 263,
       "sha256": "33a71c55b1d4c9ae9b215c80344e3d34d923fd05303d2203782107abc1218d33"
-    },
-    {
-      "path": "plugins/native/local-skill-bench/client-src/views.js",
-      "bytes": 367,
-      "sha256": "f120310274bd894396d6cc6adfc26a496bd924947bd440535260c3edbe35b283"
     },
     {
       "path": "plugins/native/local-skill-bench/cordis.patch.yml",
@@ -1721,11 +1881,6 @@
       "path": "tests/projects.test.mjs",
       "bytes": 2867,
       "sha256": "dd1cbc92ae720c353d5349aa34d53d4a66e64960686069136f66ef7600144065"
-    },
-    {
-      "path": "verify.py",
-      "bytes": 1152,
-      "sha256": "7f1994260b9ab854bdc9c8cb3079e0af7f728a13846607ba93bd9d851c3fbaed"
     }
   ]
 }

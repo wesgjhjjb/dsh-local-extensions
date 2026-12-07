@@ -1,0 +1,4 @@
+# Scout AI Search bundle entry
+- insert:
+    - id: scout-ai-search-host
+      name: scout-ai-search
