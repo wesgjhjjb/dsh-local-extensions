@@ -9,18 +9,18 @@
     },
     {
       "path": "LICENSE-SCOPE.json",
-      "bytes": 15043,
-      "sha256": "d1f91bf589ba104230e806f36164c14e50503b4d1bf2baa638cf1295952316b3"
+      "bytes": 15892,
+      "sha256": "c1a07b175b1a6f1d78022167f35229ff9b13e44cbd081bfafeea249a91420dc4"
     },
     {
       "path": "PUBLIC-MANIFEST-CHANGES.json",
       "bytes": 1069,
-      "sha256": "46a234520724ba1fcf40d8d94afaad83900d9d1fdc9430214d7744e18293fe16"
+      "sha256": "dd71df214c2bd06403aa895eba2a6fa7fcf3b6fe46b7bab204f4f9a3096d185b"
     },
     {
       "path": "README.md",
-      "bytes": 7369,
-      "sha256": "5c7f82a4f34c0bd074d4823ee88afbf42d37c20146f4eed9fa5c42e93f02f311"
+      "bytes": 7539,
+      "sha256": "285fdb6757d5a1d1a44bc4723154508bce48a7f8ea9f7492e17890abb9b94afb"
     },
     {
       "path": "docs/first-install.md",
@@ -808,6 +808,56 @@
       "sha256": "5cd29b2bc7258ed4590b1d0db22f4812b1c2d303f01f578e76521e514acc22aa"
     },
     {
+      "path": "plugins/cordis/network-content-auditor/LICENSE",
+      "bytes": 1068,
+      "sha256": "0b020f42b25a12e0184ea30f6db92999d111158527a4ef0ef0a7c3e462ce757a"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/README.md",
+      "bytes": 1052,
+      "sha256": "901c228a700aa1254b0e11f80c3d4fea8b72c70ee8d9884aec0886090633c628"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/audit.js",
+      "bytes": 7009,
+      "sha256": "e50c160064555d192e08a49ed373c3df349907cf7aff659b19a093ae6ef2c177"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/cordis.patch.yml",
+      "bytes": 545,
+      "sha256": "df091838787e23c23ecdc1eac57a601e72e70b849f0aa966b5ffd862f8ae0c88"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/icon.svg",
+      "bytes": 351,
+      "sha256": "24b54e04260502ce36d34dab0c24dd8643fb21f8d4709e6ed5d839a7363e4ce0"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/locale/en.json",
+      "bytes": 193,
+      "sha256": "945294f8d2c80b22c3d3810915d6c07929e96cf0316c215d2d36544e7503d6d5"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/locale/zh.json",
+      "bytes": 190,
+      "sha256": "ad04c3f45dbc9364cd5ed995529500f112549e64bc06ff5f56a920759e988271"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/package.json",
+      "bytes": 560,
+      "sha256": "1e669c3a5f6f56cbde265bb46d2f26c5985cdd545204209f3cfae3d69dfc0df3"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/server.js",
+      "bytes": 2307,
+      "sha256": "439a21bce5260b5e2ec21fdd4976647b8aa980a5292ee226174285c053a72a10"
+    },
+    {
+      "path": "plugins/cordis/network-content-auditor/tests/audit.test.js",
+      "bytes": 1270,
+      "sha256": "87fb9fded682d4db2ef0d610f84b7cf04c453a8a5bce14f508a291055d261c6b"
+    },
+    {
       "path": "plugins/cordis/scout-ai-search/CHANGELOG.md",
       "bytes": 153,
       "sha256": "fd8c204cc5d53e47e78b0200d6bacfe247f64eafa57924e263c6dad8073db60f"
@@ -1196,6 +1246,41 @@
       "path": "plugins/native/local-dafeiyu-skill-lock/tests/scanner.test.js",
       "bytes": 6548,
       "sha256": "2e6b56ed9a26eec57c559040060fb3450810d861b548373c02ca2f5b2f8e2933"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/LICENSE",
+      "bytes": 1068,
+      "sha256": "0b020f42b25a12e0184ea30f6db92999d111158527a4ef0ef0a7c3e462ce757a"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/README.md",
+      "bytes": 832,
+      "sha256": "59d5fffeb8dbcbb174e6a1714078133fca89a36a330257417cedf3cee9fb42cf"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/cordis.patch.yml",
+      "bytes": 97,
+      "sha256": "24b8fa1acc0448ac2acc4bd2759fae565e9731746bc1641c2f20bd9b8d110ef5"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/lib/audit.js",
+      "bytes": 7009,
+      "sha256": "e50c160064555d192e08a49ed373c3df349907cf7aff659b19a093ae6ef2c177"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/lib/index.js",
+      "bytes": 2678,
+      "sha256": "0cdad5eabd2683ddbd41eadffdd8d2e0c0b6f7e13ac737cb4e70dfb2a756c382"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/package.json",
+      "bytes": 921,
+      "sha256": "56b544e338cdd8a81eb0c772bfef9a136a4975ac2e11099777a6c2ad30d0f88a"
+    },
+    {
+      "path": "plugins/native/local-network-content-auditor/test/audit.test.js",
+      "bytes": 691,
+      "sha256": "5d5b604e3cc37e532f9ab7a50af80775c23cb7f4f3fa9e5ce88a79ca233af775"
     },
     {
       "path": "plugins/native/local-presend-redact/LICENSE",

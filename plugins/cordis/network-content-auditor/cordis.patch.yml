@@ -1,0 +1,11 @@
+- insert:
+    - id: network-content-auditor
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: network_content_auditor
+        transport: stdio
+        command: C:/Users/Administrator/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/node/bin/node.exe
+        args:
+          - C:/Users/Administrator/Documents/deepseek-harness/default-workspace/network-content-auditor/server.js
+        cwd: C:/Users/Administrator/Documents/deepseek-harness/default-workspace/network-content-auditor
+        failOnStartupError: false

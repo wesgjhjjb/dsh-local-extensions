@@ -13,7 +13,7 @@ for rel,row in expected.items():
  data=p.read_bytes();assert len(data)==row['bytes'] and hashlib.sha256(data).hexdigest()==row['sha256'],rel
 skills=list((root/'skills').glob('*/SKILL.md'))
 plugins=list((root/'plugins').glob('*/*/package.json'))
-assert len(skills)==30 and len(plugins)==19
+assert len(skills)==30 and len(plugins)==21
 assert not any('.git' in Path(x['path']).parts for x in manifest['files']), 'Snapshot must not list Git history'
 assert not any(p.name in {'node_modules','.env','credentials.json'} for p in root.rglob('*'))
 print(json.dumps({'status':'PASS','files':len(expected),'plugins':len(plugins),'skills':len(skills),'scope':'snapshot integrity, not runtime verification'}))

@@ -1,0 +1,3 @@
+- insert:
+    - id: local-network-content-auditor-host
+      name: local-network-content-auditor
